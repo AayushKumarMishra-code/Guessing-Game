@@ -1,6 +1,14 @@
 import java.util.Scanner;
-class Guesser{
+/**
+ * Using this class you can create a gusser object.
+ */
+ class Guesser{
     int gnum;
+    /**
+     * Using gussingName method we can take the number from the guesser.
+     * @param    No parameter needed.
+     * @return Integer.   
+     */
     int gussingName() {
         System.out.println("Guesser, please guess a number: ");
         Scanner scan= new Scanner(System.in);
@@ -8,8 +16,18 @@ class Guesser{
         return gnum;
     }
 }
-class Player{
+
+    /**
+    Player class help us to create player object.  
+     */
+ class Player{
     int pnum;
+
+    /**
+     * Using predictingNum method we can take the number from the players.
+     * @param    No parameter needed.
+     * @return Integer.   
+     */
     int predictingNum() {
         System.out.println("Player, please guess a number: ");
         Scanner scan = new Scanner(System.in);
@@ -18,7 +36,11 @@ class Player{
     }
 }
 
-class Umpire{
+    /**
+     * Using Umpire, a umpire object can compare the numbers given by Guesser and Players .   
+     */
+
+ class Umpire{
     int numFromguesser;
     int numFromplayer1;
     int numFromplayer2;
@@ -56,6 +78,10 @@ class Umpire{
         }
     }
 }
+
+/**
+     * GuesserGameApp is name of the class where the main method is present.
+     */
 
 public class GuesserGameApp
 {
